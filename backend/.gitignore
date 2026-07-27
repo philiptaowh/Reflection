@@ -1,0 +1,8 @@
+/logs/*.log
+/logs/*.log.*
+/data/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
